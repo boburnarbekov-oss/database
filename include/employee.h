@@ -15,5 +15,5 @@ struct Employee { //чтобы можно было менять зарплату
         void change_name(std::string new_name);
         void change_age(int new_age);
         void change_salary(double new_salary);
-
+        
 };
