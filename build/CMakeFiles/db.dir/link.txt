@@ -1,1 +1,0 @@
-/usr/bin/g++ -g CMakeFiles/db.dir/src/main.cpp.o CMakeFiles/db.dir/src/employee.cpp.o CMakeFiles/db.dir/src/database.cpp.o -o db 

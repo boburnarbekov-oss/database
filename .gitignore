@@ -1,0 +1,25 @@
+# build directories
+build/
+build-debug/
+build-release/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# compile commands
+compile_commands.json
+
+# VS Code
+.vscode/
+
+# clangd cache
+.cache/
+
+# binaries
+*.o
+*.out
+*.exe
+db
