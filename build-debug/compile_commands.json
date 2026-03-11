@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/home/bobur/projects/database/build-debug",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/db.dir/src/main.cpp.o -c /home/bobur/projects/database/src/main.cpp",
+  "file": "/home/bobur/projects/database/src/main.cpp"
+},
+{
+  "directory": "/home/bobur/projects/database/build-debug",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/db.dir/src/employee.cpp.o -c /home/bobur/projects/database/src/employee.cpp",
+  "file": "/home/bobur/projects/database/src/employee.cpp"
+},
+{
+  "directory": "/home/bobur/projects/database/build-debug",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/db.dir/src/database.cpp.o -c /home/bobur/projects/database/src/database.cpp",
+  "file": "/home/bobur/projects/database/src/database.cpp"
+}
+]

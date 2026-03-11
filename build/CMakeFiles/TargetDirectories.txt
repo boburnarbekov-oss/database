@@ -1,0 +1,3 @@
+/home/bobur/projects/database/build/CMakeFiles/db.dir
+/home/bobur/projects/database/build/CMakeFiles/edit_cache.dir
+/home/bobur/projects/database/build/CMakeFiles/rebuild_cache.dir
